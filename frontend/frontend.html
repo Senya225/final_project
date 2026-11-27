@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Складской Учёт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📦 Система учёта склада</h1>
+        <p>Управление товарами и остатками</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Добавить товар</h2>
+            <form id="productForm">
+                <input type="text" id="name" placeholder="Название (Ноутбук)" required>
+                <input type="text" id="sku" placeholder="Артикул (LAP-001)" required>
+                <input type="number" id="min_stock" placeholder="Мин. остаток (5)" required>
+                <button type="submit">Добавить</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Действия на складе</h2>
+            <form id="stockForm">
+                <input type="text" id="stock_sku" placeholder="Артикул (LAP-001)" required>
+                <input type="number" id="quantity" placeholder="Количество (10)" required>
+                <button type="submit">Оформить приход</button>
+            </form>
+        </section>
+
+        <section class="card" id="productsList">
+            <h2>Список товаров</h2>
+            <div id="list"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
